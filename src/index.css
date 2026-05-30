@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* --- BACKGROUNDS --- */
+  --color-bg-base: #121212;        /* Main app background - every screen */
+  --color-bg-surface: #1E1E1E;     /* Cards, sheets, modals */
+  --color-bg-surface-high: #2A2A2A; /* Inputs, inner cards, elevated elements */
+
+  /* --- BRAND ACCENT --- */
+  --color-accent: #0066FF;         /* CTAs, active states, links, focus rings */
+
+  /* --- STATUS COLOURS (fuel queue & system states) --- */
+  --color-status-available: #00E676;  /* Green: station flowing, success */
+  --color-status-warning: #FFB300;    /* Amber: medium queue, warnings */
+  --color-status-chaos: #FF3D00;      /* Red: long queue, errors, expiring timer */
+
+  /* --- TEXT --- */
+  --color-text-primary: #FFFFFF;      /* All main readable text */
+  --color-text-secondary: #A0A0A0;    /* Subtitles, captions, timestamps */
+
+  /* --- BORDERS & DIVIDERS --- */
+  --color-border: #2E2E2E;           /* Subtle separators between cards */
+
+  /* --- FONT --- */
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* --- BORDER RADIUS --- */
+  --radius-card: 12px;     /* Cards and modals */
+  --radius-input: 12px;    /* Input fields */
+  --radius-pill: 9999px;   /* Buttons and badges */
+  --radius-sheet: 24px;    /* Bottom sheet top corners */
+}
+
+/* Apply base dark background globally */
+body {
+  background-color: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  /* Prevent horizontal scroll on mobile */
+  overflow-x: hidden;
+}
